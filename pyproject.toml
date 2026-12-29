@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ipman"
+version = "1.0.0"
+description = "Offline IP addressing toolkit"
+requires-python = ">=3.9"
+dependencies = []
+readme = "README.md"
+
+[project.scripts]
+ipman = "ipman.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["ipman*"]
+
+[tool.setuptools.package-data]
+"ipman.web" = ["static/*"]

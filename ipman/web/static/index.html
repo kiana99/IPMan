@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IPMan — IP toolkit</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header><div class="brand">IP<span>Man</span></div><div class="status"><i></i> Local · v1.0.0</div></header>
+  <main>
+    <aside><nav aria-label="Tools" id="tools">
+      <button data-tool="subnet" aria-pressed="true">Subnet calculator</button>
+      <button data-tool="convert">IP converter</button>
+      <button data-tool="hosts">List addresses</button>
+      <button data-tool="contains">Membership</button>
+      <button data-tool="overlap">Subnet overlap</button>
+      <button data-tool="split">Split subnet</button>
+      <button data-tool="range">Range to CIDR</button>
+      <button data-tool="aggregate">Aggregate networks</button>
+      <button data-tool="classify">Address classification</button>
+    </nav></aside>
+    <section class="workspace">
+      <h1 id="title">Subnet calculator</h1>
+      <p id="description">Calculate network boundaries, masks and usable host ranges.</p>
+      <form id="form"><div id="fields"></div><button class="primary" type="submit">Calculate</button></form>
+      <p id="error" role="alert" hidden></p>
+      <section id="results" aria-labelledby="results-title" hidden>
+        <div class="result-head"><h2 id="results-title">Result</h2><button id="copy" type="button">Copy result</button></div>
+        <div id="output" aria-live="polite"></div>
+        <button id="next" type="button" hidden>Next page →</button>
+      </section>
+      <p class="note">All input stays on this computer. No internet connection is required.</p>
+    </section>
+  </main>
+</body>
+</html>
